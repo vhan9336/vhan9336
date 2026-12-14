@@ -4,7 +4,7 @@
 
 # Vihaan Sai Maheshwar
 
-**AI/ML Researcher · Robotics & Full-Stack Developer**
+**AI/ML · Robotics & Full-Stack**
 
 <p>
   <a href="https://www.linkedin.com/in/vihaan-sai-maheshwar-13a996413" target="_blank">
