@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/pixel-sunset.jpg" width="100%" alt="Vihaan Sai Maheshwar"/>
+<img src="./pixel-sunset.jpg" width="100%" alt="Vihaan Sai Maheshwar"/>
 
 # Vihaan Sai Maheshwar
 
