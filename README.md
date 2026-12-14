@@ -1,112 +1,86 @@
 <div align="center">
-<!-- <!---->-->
-<!---->
-<h1 align="center">Hey, I'm Vihaan S. 👋</h1>
-<h6>Full-Stack Developer</h6>
-</div> 
 
-<p align="center">
-<a href="https://www.linkedin.com/in/your-handle/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Gabriele%20Grandinetti-0077B5?style=for-the-badge&logo=data:image/svg%2Bxml%3Bbase64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMCAyMCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEyNCwtNzMxOSkiPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xNDQsNzMzOSBMMTQwLDczMzkgTDE0MCw3MzMyLjAwMSBDMTQwLDczMzAuMDgxIDEzOS4xNTMsNzMyOS4wMSAxMzcuNjM0LDczMjkuMDEgQzEzNS45ODEsNzMyOS4wMSAxMzUsNzMzMC4xMjYgMTM1LDczMzIuMDAxIEwxMzUsNzMzOSBMMTMxLDczMzkgTDEzMSw3MzI2IEwxMzUsNzMyNiBMMTM1LDczMjcuNDYyIEMxMzUsNzMyNy40NjIgMTM2LjI1NSw3MzI1LjI2IDEzOS4wODMsNzMyNS4yNiBDMTQxLjkxMiw3MzI1LjI2IDE0NCw3MzI2Ljk4NiAxNDQsNzMzMC41NTggTDE0NCw3MzM5IEwxNDQsNzMzOSBaIE0xMjYuNDQyLDczMjMuOTIxIEMxMjUuMDkzLDczMjMuOTIxIDEyNCw3MzIyLjgxOSAxMjQsNzMyMS40NiBDMTI0LDczMjAuMTAyIDEyNS4wOTMsNzMxOSAxMjYuNDQyLDczMTkgQzEyNy43OSw3MzE5IDEyOC44ODMsNzMyMC4xMDIgMTI4Ljg4Myw3MzIxLjQ2IEMxMjguODg0LDczMjIuODE5IDEyNy43OSw3MzIzLjkyMSAxMjYuNDQyLDczMjMuOTIxIEwxMjYuNDQyLDczMjMuOTIxIFogTTEyNCw3MzM5IEwxMjksNzMzOSBMMTI5LDczMjYgTDEyNCw3MzI2IEwxMjQsNzMzOSBaIi8+PC9nPjwvc3ZnPg=="/>
-</a>
-
-  <a href="https://github.com/vhan9336" target="_blank">
-    <img src="https://img.shields.io/badge/website-gabrielegrandinetti.dev-F7DF1E?style=for-the-badge&logo=devbox&logoColor=%23ffffff"/>
-  </a>
-
-  <a href="mailto:you@example.com" target="_blank">
-    <img src="https://img.shields.io/badge/email-gabriele.grandinetti%40hotmail.com-0078D4?style=for-the-badge&logo=mailgun&logoColor=%23ffffff"/>
-  </a>
-</p>
-
-## 🧑‍💻 About Me
-
-<em>✏️ A sentence about you and what you do.</em>
-<em>✏️ A sentence about you and what you do.</em>
-
-<em>✏️ A sentence about you and what you do.</em>
-
-- 🏙️ <em>✏️ A sentence about you and what you do.</em>
-- 🔭 <em>✏️ A sentence about you and what you do.</em>
-- 💡 <em>✏️ A sentence about you and what you do.</em>
-- 🌐 <em>✏️ A sentence about you and what you do.</em>
-
-## 🛠️ Tech Stack
-
-### Backend
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring%20Ecosystem-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=flat-square&logo=fastapi&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-FF6F00?style=flat-square&logo=apachekafka&logoColor=white)
-
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-### Database
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-### DevOps & Tooling
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![NATS](https://img.shields.io/badge/NATS-199bfc?style=flat-square&logo=natsdotio&logoColor=white)
-
-### Code Quality & Security
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
-![SonarCloud](https://img.shields.io/badge/SonarCloud-F3702A?style=flat-square&logo=sonarcloud&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
-![Semgrep](https://img.shields.io/badge/Semgrep-1A1A1A?style=flat-square&logo=semgrep&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)
-
-## 🚀 Featured Project — PagaTu
-
-> <em>✏️ What you built and why it matters.</em>
-
-| Layer | Stack |
-|---|---|
-| **Frontend** | React · Vite · TypeScript |
-| **Backend** | Java · Spring Boot · REST API |
-| **Messaging** | Apache Kafka · NATS |
-| **Database** | PostgreSQL |
-| **DevOps** | Docker · GitHub Actions · PM2 |
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5EFE6,50:E6D8C3,100:C9B393&height=220&section=header&text=Vihaan%20Sai%20Maheshwar&fontSize=42&fontColor=141413&fontAlignY=38&desc=AI%2FML%20Researcher%20%C2%B7%20Robotics%20%26%20Full-Stack%20Developer&descSize=16&descAlignY=60&descColor=3D3B37" width="100%" alt="Vihaan Sai Maheshwar"/>
 
 <p>
-  <a href="https://github.com/vhan9336?tab=repositories">
-    <img src="https://img.shields.io/badge/Backend%20Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/vihaan-sai-maheshwar-13a996413" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Vihaan_Sai_Maheshwar-141413?style=for-the-badge&logo=linkedin&logoColor=FAF9F5&labelColor=D97757" alt="LinkedIn"/>
   </a>
-<br></br>
-  <a href="https://github.com/vhan9336?tab=repositories">
-    <img src="https://img.shields.io/badge/Frontend%20Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://github.com/vhan9336" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-@vhan9336-141413?style=for-the-badge&logo=github&logoColor=FAF9F5&labelColor=788C5D" alt="GitHub"/>
+  </a>
+  <a href="mailto:vihaan.111011@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-vihaan.111011%40gmail.com-141413?style=for-the-badge&logo=gmail&logoColor=FAF9F5&labelColor=6A9BCC" alt="Email"/>
   </a>
 </p>
 
-## 📊 GitHub Stats
-
-<div align="center">
- 
-<img src="https://streak-stats.demolab.com/?user=vhan9336&theme=dark&hide_border=true" height="160"/>
-  
-![](https://github-readme-stats.shion.dev/api?username=vhan9336&theme=dark&hide_border=true&include_all_commits=false&count_private=true)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vhan9336&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
-
-<img src="https://img.shields.io/github/followers/vhan9336?label=Followers&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117"/>
-
-<img src="https://img.shields.io/github/stars/vhan9336?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117"/>
-
-<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/vhan9336&label=Profile%20Views&query=$.public_repos&style=for-the-badge&color=1a1b27&labelColor=0D1117&logo=github"/>
 </div>
 
-<p align="center"><sub>Vihaan S. · <a href="https://www.gitskins.com/readme-generator?template=community-cat-fullstack-read-me-4a6c">Cat Fullstack Read.me</a> template by <a href="https://www.gitskins.com/creators/Lele97">@Lele97</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vhan9336">GitSkins</a></sub></p>
+---
+
+## Overview
+
+I am a student researcher, robotics engineer, and software developer based in Moorestown, New Jersey. My work sits at the intersection of low-latency state estimation, applied machine learning, and resilient human-centred software.
+
+* **Research** — Investigating applied machine learning across clinical data and autonomous state estimation.
+* **Robotics & Hardware Engineering** — Serving as a CAD/CNC specialist and pit-crew technician for my **FIRST Robotics Competition (FRC)** team, developing mechanical assemblies alongside automated match-prediction tooling.
+* **Technical Education & Outreach** — Co-founding **STEMGrow** and contributing software and engineering curricula to **STEM For Others** to broaden access to practical STEM instruction.
+* **Further Interests** — Multimodal machine learning, embedded sensor fusion, full-stack systems architecture, and performing on cello and electric guitar.
+
+---
+
+## Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` · `C++` · `JavaScript` |
+| **Frontend & Mobile** | `React` · `React Native` · `Next.js` · `Vite` · `HTML5` · `CSS3` |
+| **AI, Data & Robotics** | `PyTorch` · `NumPy` · `OpenAI API` · `Autodesk Fusion 360` · `Arduino` |
+| **Infrastructure & Tooling** | `Git` · `GitHub Actions` · `Docker` · `Linux` |
+
+---
+
+## Selected Work
+
+### CURA — *Congressional Recognition Award Winner*
+An offline-capable mobile safety and wellness companion designed to mitigate unattended emergencies among older adults and individuals living alone. The architecture integrates periodic check-in prompts, continuous background acoustic anomaly detection (identifying falls, impacts, and vocal distress), automated emergency-contact dispatch, and an embedded conversational resource assistant—all without relying on continuous Wi-Fi connectivity.
+
+* **Stack:** React Native, JavaScript, Real-Time Background Audio Processing, OpenAI API, Offline-First Alerting
+
+### Lightweight EKF & Learned Trajectory Smoother
+An experimental benchmarking harness evaluating standard Extended Kalman Filters against an optimised, low-latency state estimator augmented with a learned residual smoother. The hybrid pipeline reduces per-iteration runtime by **85.48%** whilst suppressing high-frequency trajectory jitter on resource-constrained edge robotics platforms.
+
+* **Stack:** Python, NumPy, PyTorch, Sensor Fusion, Autonomous Systems
+
+### Subsidium — *HackPHS Category Winner*
+A lunar landing hazard-detection and navigation system engineered at HackPHS to classify safe descent zones and support autonomous planetary landing guidance.
+
+* **Stack:** Python, Computer Vision, Terrain Analysis, React, JavaScript
+
+<p align="center">
+  <a href="https://github.com/vhan9336?tab=repositories">
+    <img src="https://img.shields.io/badge/View_All_Repositories-141413?style=for-the-badge&logo=github&logoColor=FAF9F5&labelColor=D97757" alt="Explore Repositories"/>
+  </a>
+</p>
+
+---
+
+## Activity & Metrics
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=vhan9336&background=141413&border=262624&ring=D97757&fire=D97757&currStreakLabel=FAF9F5&sideLabels=FAF9F5&currStreakNum=FAF9F5&sideNums=FAF9F5&dates=B0AEA5" height="160" alt="GitHub Streak"/>
+
+<img src="https://github-readme-stats.shion.dev/api?username=vhan9336&bg_color=141413&title_color=D97757&text_color=FAF9F5&icon_color=788C5D&border_color=262624&include_all_commits=false&count_private=true" alt="GitHub Stats"/>
+
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=vhan9336&bg_color=141413&title_color=D97757&text_color=FAF9F5&border_color=262624&include_all_commits=false&count_private=true&layout=compact" alt="Top Languages"/>
+
+<p>
+  <img src="https://img.shields.io/github/followers/vhan9336?label=Followers&style=for-the-badge&logo=github&logoColor=FAF9F5&color=141413&labelColor=262624" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/vhan9336?affiliations=OWNER&label=Stars&style=for-the-badge&logo=github&logoColor=FAF9F5&color=141413&labelColor=262624" alt="Stars"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/vhan9336&label=Public_Repos&query=$.public_repos&style=for-the-badge&logo=github&logoColor=FAF9F5&color=141413&labelColor=262624" alt="Public Repositories"/>
+</p>
+
+<sub>Vihaan Sai Maheshwar · Moorestown, NJ</sub>
+
+</div>
