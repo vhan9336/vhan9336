@@ -39,8 +39,8 @@ I am a student researcher, robotics engineer, and software developer based in Mo
 | :--- | :--- |
 | **Languages** | `Python` · `C++` · `JavaScript` |
 | **Frontend &amp; Mobile** | `React` · `React Native` · `Next.js` · `Vite` · `HTML5` · `CSS3` |
-| **AI, Data &amp; Robotics** | `PyTorch` · `NumPy` · `OpenAI API` · `Autodesk Fusion 360` · `Arduino` |
-| **Infrastructure &amp; Tooling** | `Git` · `GitHub Actions` · `Docker` · `Linux` |
+| **AI, Data &amp; Robotics** | `PyTorch` · `NumPy` · `Onshape` · `Autodesk Fusion 360` · `Arduino` |
+| **Infrastructure &amp; Tooling** | `Git` · `GitHub Actions`|
 
 ---
 
