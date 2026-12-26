@@ -69,22 +69,6 @@ A lunar landing hazard-detection and navigation system engineered at HackPHS to 
 
 ---
 
-## Activity &amp; Metrics
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=vhan9336&amp;background=141413&amp;border=262624&amp;ring=D97757&amp;fire=D97757&amp;currStreakLabel=FAF9F5&amp;sideLabels=FAF9F5&amp;currStreakNum=FAF9F5&amp;sideNums=FAF9F5&amp;dates=B0AEA5" height="160" alt="GitHub Streak"/>
-
-<img src="https://github-readme-stats.shion.dev/api?username=vhan9336&amp;bg_color=141413&amp;title_color=D97757&amp;text_color=FAF9F5&amp;icon_color=788C5D&amp;border_color=262624&amp;include_all_commits=false&amp;count_private=true" alt="GitHub Stats"/>
-
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=vhan9336&amp;bg_color=141413&amp;title_color=D97757&amp;text_color=FAF9F5&amp;icon_color=788C5D&amp;border_color=262624&amp;include_all_commits=false&amp;count_private=true&amp;layout=compact" alt="Top Languages"/>
-
-<p>
-  <img src="https://img.shields.io/github/followers/vhan9336?label=Followers&amp;style=for-the-badge&amp;logo=github&amp;logoColor=FAF9F5&amp;color=141413&amp;labelColor=262624" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/vhan9336?affiliations=OWNER&amp;label=Stars&amp;style=for-the-badge&amp;logo=github&amp;logoColor=FAF9F5&amp;color=141413&amp;labelColor=262624" alt="Stars"/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/vhan9336&amp;label=Public_Repos&amp;query=$.public_repos&amp;style=for-the-badge&amp;logo=github&amp;logoColor=FAF9F5&amp;color=141413&amp;labelColor=262624" alt="Public Repositories"/>
-</p>
-
 <sub>Vihaan Sai Maheshwar · Moorestown, NJ</sub>
 
 </div>
