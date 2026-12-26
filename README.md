@@ -46,7 +46,7 @@ I am a student researcher, robotics engineer, and software developer based in Mo
 
 ## Selected Work
 
-### CURA — *Congressional Recognition Award Winner*
+### CURA — *CAC Congressional Recognition Recipient [not overall winner]*
 An offline-capable mobile safety and wellness companion designed to mitigate unattended emergencies among older adults and individuals living alone. The architecture integrates periodic check-in prompts, continuous background acoustic anomaly detection (identifying falls, impacts, and vocal distress), automated emergency-contact dispatch, and an embedded conversational resource assistant—all without relying on continuous Wi-Fi connectivity.
 
 * **Stack:** React Native, JavaScript, Real-Time Background Audio Processing, OpenAI API, Offline-First Alerting
