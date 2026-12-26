@@ -24,7 +24,7 @@
 
 ## Overview
 
-I am a student researcher, robotics engineer, and software developer based in Moorestown, New Jersey. My work sits at the intersection of low-latency state estimation, applied machine learning, and resilient human-centred software.
+I am an aspiring student researcher, robotics engineer, and software developer based in Moorestown, New Jersey. My work sits at the intersection of low-latency state estimation, applied machine learning, and resilient human-centred software.
 
 * **Research** — Investigating applied machine learning across clinical data and autonomous state estimation.
 * **Robotics &amp; Hardware Engineering** — Serving as a CAD/CNC specialist and pit-crew technician for my **FIRST Robotics Competition (FRC)** team, developing mechanical assemblies alongside automated match-prediction tooling.
